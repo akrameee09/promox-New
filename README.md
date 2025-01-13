@@ -97,3 +97,9 @@ qm destroy 141 --purge
 ```
 rsync -avzP -e "ssh -p 60222" root@103.57.151.81:/var/lib/vz/dump/vzdump-qemu-103-2024_12_17-10_35_56.vma.zst /var/lib/vz/dump/
 ```
+```
+ceph mon remove node-01
+```
+```
+ceph mon dump
+```
