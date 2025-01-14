@@ -58,6 +58,12 @@ ceph osd out osd.0
 ceph osd crush remove osd.0
 ceph auth del osd.0
 ceph osd rm osd.0
+```
+#Node remove OSD
+```
+ceph mon remove node-04
+ceph osd crush remove node-04
+```
 
 ```
 #cluster restart command
