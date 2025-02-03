@@ -109,3 +109,7 @@ ceph mon remove node-01
 ```
 ceph mon dump
 ```
+remove node
+```
+rm -rf /etc/pve/nodes/node-03
+```
