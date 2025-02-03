@@ -113,3 +113,6 @@ remove node
 ```
 rm -rf /etc/pve/nodes/node-03
 ```
+```
+ceph osd crush remove node-03
+```
