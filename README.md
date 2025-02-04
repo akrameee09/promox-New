@@ -109,6 +109,9 @@ ceph mon remove node-01
 ```
 ceph mon dump
 ```
+```
+nano /etc/ceph/ceph.conf
+```
 remove node
 ```
 rm -rf /etc/pve/nodes/node-03
