@@ -122,3 +122,6 @@ ceph osd crush remove node-03
 ```
 nano /etc/ceph/ceph.conf
 ```
+```
+/var/lib/ceph/mon
+```
