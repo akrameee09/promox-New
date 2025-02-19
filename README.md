@@ -127,5 +127,5 @@ nano /etc/ceph/ceph.conf
 ```
 
 ```
-nano /etc/ssh/sshd_config
+nano /etc/ssh/sshd_config.d/
 ```
