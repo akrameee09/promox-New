@@ -125,3 +125,7 @@ nano /etc/ceph/ceph.conf
 ```
 /var/lib/ceph/mon
 ```
+
+```
+nano /etc/ssh/sshd_config
+```
