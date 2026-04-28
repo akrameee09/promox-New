@@ -131,7 +131,10 @@ nano /etc/ssh/sshd_config.d/
 ```
 
 ```
-From New OS remove disk old
+#From New OS remove disk old
+```
+````
 lsblk
+```
 dmsetup remove ceph--448ed526--086d--47ca--a94c--ef2146536c75-osd--block--01f713d6--1965--468e--86f2--b24a51cc8a71
 ```
